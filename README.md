@@ -55,9 +55,9 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| HTML | GET Page HTML by URL |
-| Selected HTML | GET HTML of a selected page area by URL and CSS selector, GET HTML of multiple page areas by URL and CSS selectors |
-| Account | GET Information about your account calls quota |
+| HTML | Get page html by url |
+| Selected HTML | Get html of a selected page area by url and css selector, Get html of multiple page areas by url and css selectors |
+| Account | Get information about your account calls quota |
 
 ---
 
